@@ -231,8 +231,7 @@ These figures are environment- and workload-dependent. Run the test yourself to 
 - Add automated tests and continuous integration.
 
 ## 👨‍💻 Author
-
-- GitHub: [@<your-username>](https://github.com/<your-username>)
+ Yash Badgujar
 
 
 
